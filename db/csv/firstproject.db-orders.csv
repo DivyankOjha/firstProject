@@ -1,0 +1,11 @@
+orderId,newProperty,contactPerson,grossAmount,currency
+1001,New Order A,John Doe,15000,USD
+1002,Order Upgrade,Jane Smith,30000,EUR
+1003,Custom Request,Mohammed Ali,12000,GBP
+1004,Express Delivery,Anna Lee,5000,USD
+1005,Subscription Renewal,Chen Wei,25000,CNY
+1006,Special Discount,Alejandro Gomez,18000,MXN
+1007,Holiday Offer,Lara Croft,7000,USD
+1008,Bulk Purchase,Igor Petrov,45000,RUB
+1009,Service Fee,Natasha Romanoff,3200,EUR
+1010,Consultation,David Kim,6000,KRW

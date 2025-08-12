@@ -1,0 +1,12 @@
+GET http://localhost:4004/sap/opu/odata/sap/API_SALES_ORDER/OrderSet?$top=2
+
+
+### 
+POST http://localhost:4004/sap/opu/odata/sap/API_SALES_ORDER/OrderSet
+Content-Type: application/json
+
+{"orderId":10010,
+"newProperty":"New Order Addsd",
+"contactPerson":"Johnaad Doedd",
+"grossAmount":150200,
+"currency":"USD"}

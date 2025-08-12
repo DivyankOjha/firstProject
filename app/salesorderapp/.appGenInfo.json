@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Aug 12 2025 10:50:52 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "Local CAP",
+    "metadataFilename": "",
+    "serviceUrl": "http://localhost:4004/sap/opu/odata/sap/API_SALES_ORDER/",
+    "appName": "salesorderapp",
+    "appTitle": "My Sales Orders",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "firstproject.app",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.139.0",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": false,
+    "generatorVersion": "1.18.4",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "OrderSet"
+      }
+    ],
+    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/salesorderapp/webapp/index.html"
+  }
+}
